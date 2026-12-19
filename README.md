@@ -39,7 +39,30 @@
 ### Step 12: 
   Stop
 # Program:
+~~~
+// Step 5: Before swap by value
+printf("Before swapv(): a = %d, b = %d\n", a, b);
+
+// Step 6: Swap using call by value
+swapv(a, b);
+
+// After swap by value
+printf("After swapv(): a = %d, b = %d (unchanged)\n", a, b);
+
+// Step 7: Before swap by reference
+printf("Before swapr(): a = %d, b = %d\n", a, b);
+
+// Step 8: Swap using call by reference
+swapr(&a, &b);
+
+// After swap by reference
+printf("After swapr(): a = %d, b = %d (swapped)\n", a, b);
+
+return 0;
+~~~
 # Output:
+<img width="639" height="385" alt="659893882-9f984dd1-e386-4434-863f-149b50a04283" src="https://github.com/user-attachments/assets/13705aac-87be-4ced-8dd5-8b1cec4bbc56" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -77,7 +100,26 @@
 ### Step 10:
   Stop
 # Program:
+~~~
+// Step 5: Prompt the user
+printf("Enter the number of terms in Fibonacci series: ");
+scanf("%d", &n);
+
+// Step 7: Display message
+printf("Fibonacci series of %d terms:\n", n);
+
+// Step 8: Generate and print Fibonacci series
+for (i = 0; i < n; i++)
+{
+    printf("%d ", fibo(i));
+}
+printf("\n");
+
+return 0;
+~~~
 # Output:
+<img width="548" height="349" alt="659894271-540dcc2d-014e-48ab-9965-9c17d8303604" src="https://github.com/user-attachments/assets/27a1438f-582d-4b5e-84eb-904862e00e55" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -119,7 +161,30 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 12:
   Stop
 # Program:
+~~~
+// Step 5: Prompt user for lower limit
+printf("Enter the lower limit: ");
+scanf("%d", &lowerLimit);
+
+// Step 7: Prompt user for upper limit
+printf("Enter the upper limit: ");
+scanf("%d", &upperLimit);
+
+// Step 9: Display message
+if (lowerLimit % 2 == 0)
+    printf("Even numbers in the range %d to %d:\n", lowerLimit, upperLimit);
+else
+    printf("Odd numbers in the range %d to %d:\n", lowerLimit, upperLimit);
+
+// Step 10: Call the recursive function
+printEvenOdd(lowerLimit, upperLimit);
+
+printf("\n");
+return 0;
+~~~
 # Output:
+<img width="446" height="359" alt="659894603-e052d618-57c8-477a-9255-684ce9b4a0bd" src="https://github.com/user-attachments/assets/fb36f345-3540-4d3d-b979-85f6c801c37e" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -161,7 +226,45 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 11:
   Stop
 # Program:
+~~~
+// Step 4: Read number of integers
+printf("Enter the number of integers: ");
+scanf("%d", &n);
+
+// Step 5: Allocate memory using calloc
+ptr = (int *)calloc(n, sizeof(int));
+
+// Step 6: Check if memory allocation was successful
+if (ptr == NULL)
+{
+    printf("Memory allocation failed!\n");
+    return 1; // Exit program
+}
+
+// Step 7: Read n integers from the user
+printf("Enter %d integers:\n", n);
+for (i = 0; i < n; i++)
+{
+    scanf("%d", ptr + i);  // Store input at ptr + i
+}
+
+// Step 8: Compute sum of the elements
+for (i = 0; i < n; i++)
+{
+    sum += *(ptr + i); // Access value at ptr + i
+}
+
+// Step 9: Print the sum
+printf("Sum of the entered integers: %d\n", sum);
+
+// Step 10: Free the allocated memory
+free(ptr);
+
+return 0;
+~~~
 # Output:
+<img width="530" height="405" alt="659894813-fae7963d-ce10-4873-be8d-11ce30392b58" src="https://github.com/user-attachments/assets/47f5c885-5cc3-48fd-a3d7-e6a0a494be4d" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -197,6 +300,23 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
+~~~
+// Step 5: Prompt user
+printf("Enter 5 integers:\n");
+
+// Step 6: Read integers into the array
+for (i = 0; i < 5; i++)
+{
+    scanf("%d", &arr[i]);
+}
+
+// Step 7: Call function to display array elements
+displayArray(arr, 5);
+
+return 0;
+~~~
 # Output:
+<img width="393" height="288" alt="659895097-4f6e210c-8ed6-4cba-af4d-20f4535b75aa" src="https://github.com/user-attachments/assets/de1292ba-f861-4698-bc7c-8fc0a0f0f1a6" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
